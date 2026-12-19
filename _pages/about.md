@@ -28,8 +28,9 @@ I completed my MSc in Information Theory and Machine Learning at [ETH Zürich](h
 
 My research interests include:
 
-- **Multimodal LLMs (MLLMs)**
-- **LLM agents**
+- **Computer vision**: visual grounding, segmentation, and 2D/3D scene understanding
+- **Multimodal LLMs (MLLMs)** and vision-language models
+- **LLM agents and RAG**: models that retrieve, reason, plan, and act, from tool use to autonomously designing neural architectures
 - **Efficient AI**: pruning (including token pruning for 2D/3D MLLMs) and faster, cheaper inference
 
 My MSc thesis on [Entropy-Gradient Grounding](https://entropy-gradient-grounding.github.io/), a training-free way to retrieve visual evidence in VLMs, became a first-author paper at **ECCV 2026**.
