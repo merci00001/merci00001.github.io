@@ -30,6 +30,12 @@ cv:
         start_date: 2019
         end_date: 2023
 
+    Awards:
+      - title: '"A Year in Japan" Scholarship'
+        awarder: Swiss-Japanese Chamber of Commerce (SJCC)
+        date: 2026-11
+        summary: Scholarship for a year in Japan, starting 2027
+
     Publications:
       - title: "Structuring Open-Ended NAS: Semi-Automated Design Knowledge Structuring with LLMs for Efficient Neural Architecture Search"
         authors:
